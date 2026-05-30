@@ -1,0 +1,6 @@
+.env
+venv/
+**pycache**/
+logs/
+database/linkedin_cookies.json
+*.pyc

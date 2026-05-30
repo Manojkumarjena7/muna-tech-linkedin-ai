@@ -1,0 +1,32 @@
+# LinkedIn AI Auto Publisher — Dependencies
+# Python 3.11+
+
+# AI & Content Generation
+google-generativeai==0.7.2
+
+# Browser Automation
+playwright==1.44.0
+
+# Telegram Integration
+python-telegram-bot==21.3
+
+# Environment Management
+python-dotenv==1.0.1
+
+# HTTP Requests (for image download / API calls)
+httpx==0.27.0
+requests==2.32.3
+
+# Image Handling
+Pillow
+
+# Scheduling
+schedule==1.2.2
+
+# Async Support
+asyncio-throttle==1.0.2
+
+# Utilities
+rich==13.7.1          # beautiful terminal logging
+colorlog==6.8.2       # colored log output
+tenacity==8.3.0       # retry decorator
